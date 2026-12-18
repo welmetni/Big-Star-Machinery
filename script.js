@@ -18,7 +18,7 @@ fillSelect(typeSelect,uniqueValues('type'));
 function regularFromSale(sale){return sale/0.75;}
 function priceHTML(item){
   if(typeof item.price!=='number' || !Number.isFinite(item.price) || item.price<=0){
-    return `<div class="price-stack call-price"><div class="sale-label">PRICING</div><div class="sale-price">CALL OR TEXT</div></div>`;
+    return `<div class="price-stack call-price"><div class="sale-label">PRICING</div><div class="sale-price">CONTACT US</div></div>`;
   }
   const regular=regularFromSale(item.price);
   return `<div class="price-stack"><div class="price-topline"><span class="regular-price">${money.format(regular)}</span><span class="discount-badge">25% OFF</span></div><div class="sale-label">SALE PRICE</div><div class="sale-price">${money.format(item.price)}</div></div>`;
@@ -32,7 +32,7 @@ function cardHTML(item){
       <div class="item-category">${item.category}</div>
       <h3 role="button" tabindex="0" data-open-item="${item.id}" aria-label="View details for ${item.title.replaceAll('"','&quot;')}" style="cursor:pointer">${item.title}</h3>
       ${priceHTML(item)}
-      <div class="card-actions"><button class="btn-outline" onclick="openItem('${item.id}')">VIEW DETAILS</button><a class="btn-gold" href="sms:8322136736?&body=${encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'.')}">TEXT US</a></div>
+      <div class="card-actions"><button class="btn-outline" onclick="openItem('${item.id}')">VIEW DETAILS</button><a class="btn-gold" href="mailto:bigstarmachinery@gmail.com?body=${encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'.')}">EMAIL US</a></div>
     </div>
   </article>`;
 }
@@ -95,7 +95,7 @@ function openItem(id){
   document.getElementById('modalPrice').innerHTML=priceHTML(item);
   document.getElementById('modalDetails').innerHTML=(item.details||[]).map(x=>`<li>${x}</li>`).join('');
   document.getElementById('modalMeta').innerHTML=item.serial?`<strong>Serial:</strong> ${item.serial}`:'';
-  document.getElementById('modalText').href='sms:8322136736?&body='+encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'. Please send me more information.');
+  document.getElementById('modalText').href='mailto:bigstarmachinery@gmail.com?body='+encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'. Please send me more information.');
   modal.hidden=false;document.body.style.overflow='hidden';
 }
 window.openItem=openItem;window.fallbackImage=fallbackImage;
