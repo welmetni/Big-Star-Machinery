@@ -29,7 +29,7 @@ function cardHTML(item){
       <div class="item-category">${item.category}</div>
       <h3>${item.title}</h3>
       ${priceHTML(item)}
-      <div class="card-actions"><button class="btn-outline" onclick="openItem('${item.id}')">VIEW DETAILS</button><a class="btn-gold" href="sms:8322136736?&body=${encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'.')}">TEXT US</a></div>
+      <div class="card-actions"><button class="btn-outline" onclick="openItem('${item.id}')">VIEW DETAILS</button><a class="btn-gold" href="mailto:bigstarmachinery@gmail.com?body=${encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'.')}">EMAIL US</a></div>
     </div>
   </article>`;
 }
@@ -81,7 +81,7 @@ function openItem(id){
   document.getElementById('modalPrice').innerHTML=priceHTML(item);
   document.getElementById('modalDetails').innerHTML=(item.details||[]).map(x=>`<li>${x}</li>`).join('');
   document.getElementById('modalMeta').innerHTML=item.serial?`<strong>Serial:</strong> ${item.serial}`:'';
-  document.getElementById('modalText').href='sms:8322136736?&body='+encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'. Please send me more information.');
+  document.getElementById('modalText').href='mailto:bigstarmachinery@gmail.com?body='+encodeURIComponent('Hi Big Star Machinery, I am interested in '+item.title+'. Please send me more information.');
   modal.hidden=false;document.body.style.overflow='hidden';
 }
 window.openItem=openItem;window.fallbackImage=fallbackImage;
