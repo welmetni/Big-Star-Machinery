@@ -20,7 +20,7 @@ const INVENTORY = [
       "Skid steer attachment",
       "Hydraulic drive",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "Built to add more capability and productivity to your skid steer on demanding jobs",
       "Great for contractors, farms, ranches, landscaping crews and property maintenance"
     ]
@@ -40,7 +40,7 @@ const INVENTORY = [
       "Standard / low-flow style mulcher",
       "Skid steer attachment",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "Built to add more capability and productivity to your skid steer on demanding jobs",
       "Great for contractors, farms, ranches, landscaping crews and property maintenance"
     ]
@@ -59,7 +59,7 @@ const INVENTORY = [
       "32 inch effective cutting width",
       "For mini excavators",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
       "Built to help contractors and property owners get more productivity from their equipment"
     ]
@@ -79,7 +79,7 @@ const INVENTORY = [
       "Control included",
       "Skid steer attachment",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "Built to add more capability and productivity to your skid steer on demanding jobs",
       "Great for contractors, farms, ranches, landscaping crews and property maintenance"
     ]
@@ -99,7 +99,7 @@ const INVENTORY = [
       "Call us to confirm machine fitment",
       "Delivery available",
       "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
+      "Ready to work — Email for current availability",
       "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
       "Built to help contractors and property owners get more productivity from their equipment"
     ]
@@ -118,7 +118,7 @@ const INVENTORY = [
       "60 inch working width",
       "Skid steer attachment",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "Built to add more capability and productivity to your skid steer on demanding jobs",
       "Great for contractors, farms, ranches, landscaping crews and property maintenance"
     ]
@@ -137,7 +137,7 @@ const INVENTORY = [
       "Mini skid steer attachment",
       "Stump / root grapple",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "Built to add more capability and productivity to your skid steer on demanding jobs",
       "Great for contractors, farms, ranches, landscaping crews and property maintenance"
     ]
@@ -157,7 +157,7 @@ const INVENTORY = [
       "Call to confirm machine fitment",
       "Delivery available",
       "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
+      "Ready to work — Email for current availability",
       "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
       "Built to help contractors and property owners get more productivity from their equipment"
     ]
@@ -165,7 +165,7 @@ const INVENTORY = [
   {
     "id": "8156",
     "title": "G1Y1 TE31 5th Wheel Hydraulic Tow Hitch",
-    "category": "Towing & Recovery",
+    "category": "Towing Attachments",
     "type": "5th Wheel Tow Hitch",
     "price": 7500,
     "status": "Available",
@@ -177,49 +177,9 @@ const INVENTORY = [
       "Heavy-duty towing / recovery attachment",
       "Delivery available",
       "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
+      "Ready to work — Email for current availability",
       "Heavy-duty towing and recovery equipment built for commercial work",
       "A practical setup for equipment yards, transport operations and recovery work"
-    ]
-  },
-  {
-    "id": "7993",
-    "title": "SKLP Hydraulic Track Pin Press Machine",
-    "category": "Shop Equipment",
-    "type": "Pin Press",
-    "price": 1875,
-    "status": "Available",
-    "image": "assets/images/inventory/track-pin-press.jpg",
-    "serial": "",
-    "details": [
-      "Hydraulic track pin press",
-      "Shop / repair equipment",
-      "Call for specifications",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "Useful shop equipment for repair, fabrication and equipment maintenance operations",
-      "A practical addition for contractors, equipment yards and service shops"
-    ]
-  },
-  {
-    "id": "7829",
-    "title": "JCT Sand Blaster",
-    "category": "Shop Equipment",
-    "type": "Sand Blaster",
-    "price": 3000,
-    "status": "Available",
-    "image": "assets/images/inventory/sand-blaster.jpg",
-    "serial": "",
-    "details": [
-      "JCT sand blasting machine",
-      "Shop equipment",
-      "Call for specifications",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "Useful shop equipment for repair, fabrication and equipment maintenance operations",
-      "A practical addition for contractors, equipment yards and service shops"
     ]
   },
   {
@@ -236,28 +196,9 @@ const INVENTORY = [
       "Call us to confirm fitment",
       "Delivery available",
       "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
+      "Ready to work — Email for current availability",
       "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
       "Built to help contractors and property owners get more productivity from their equipment"
-    ]
-  },
-  {
-    "id": "7902",
-    "title": "Landhero Water Pump",
-    "category": "Other Equipment",
-    "type": "Water Pump",
-    "price": 595,
-    "status": "Available",
-    "image": "assets/images/inventory/water-pump.jpg",
-    "serial": "",
-    "details": [
-      "Portable water pump",
-      "Call for engine / pump specifications",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "Ready for work and priced to move",
-      "Call or text for availability, fitment questions and delivery options"
     ]
   },
   {
@@ -319,7 +260,7 @@ const INVENTORY = [
       "Great for irrigation, conduit, low-voltage lines, drainage, landscaping and utility trenches",
       "Chain-style digging system helps produce a consistent trench",
       "A productive attachment for contractors and property owners who need fast trenching in tight areas",
-      "Call with your mini skid steer model to confirm fitment",
+      "Email us with your mini skid steer model to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -364,7 +305,7 @@ const INVENTORY = [
       "Great for landscaping, seed-bed preparation, gardens, farms, food plots and property renovation",
       "Turns rough ground into workable soil and helps reduce manual ground preparation",
       "Skid steer quick-attach design for fast hookup",
-      "Call with your machine model and hydraulic flow to confirm fitment",
+      "Email us with your machine model and hydraulic flow to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -388,7 +329,7 @@ const INVENTORY = [
       "Wide 72-inch cutting deck helps cover more ground with fewer passes",
       "Excellent for ranches, acreage, fence lines, trails, right-of-ways, job sites and property cleanup",
       "Heavy steel deck and open-front design make it a strong attachment for serious land maintenance",
-      "Call with your skid steer model and hydraulic flow to confirm fitment",
+      "Email us with your skid steer model and hydraulic flow to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -411,9 +352,9 @@ const INVENTORY = [
       "New / unused",
       "Representative category photo; actual item may vary",
       "Delivery available",
-      "Call or text with your machine model to confirm fitment",
+      "Email with your machine model to confirm fitment",
       "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
+      "Ready to work — Email for current availability",
       "Built to add more capability and productivity to your skid steer on demanding jobs",
       "Great for contractors, farms, ranches, landscaping crews and property maintenance"
     ],
@@ -434,7 +375,7 @@ const INVENTORY = [
       "Ideal for brush, logs, limbs, debris, landscaping material and property cleanup",
       "Compact attachment built for mini skid steers working in tighter areas",
       "Excellent upgrade for land clearing, cleanup and material handling",
-      "Call with your machine model to confirm fitment",
+      "Email us with your machine model to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -481,7 +422,7 @@ const INVENTORY = [
       "Hydraulic drive with skid steer quick-attach mounting",
       "Wide cutting design helps cover ground faster on land-clearing and maintenance jobs",
       "A strong attachment for contractors, farms, ranches and landscaping crews",
-      "Call with your skid steer model and hydraulic flow to confirm fitment",
+      "Email us with your skid steer model and hydraulic flow to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -505,7 +446,7 @@ const INVENTORY = [
       "Great for ranches, acreage, trails, fence lines, road edges and land clearing work",
       "Enclosed heavy steel housing helps contain material while mowing",
       "Hydraulic drive and skid steer quick-attach mounting",
-      "Call with your skid steer model and hydraulic flow to confirm fitment",
+      "Email us with your skid steer model and hydraulic flow to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -519,7 +460,7 @@ const INVENTORY = [
   {
     "id": "sheet-13",
     "title": "5th Wheel Wrecker Attachment FW80",
-    "category": "Towing & Recovery",
+    "category": "Towing Attachments",
     "type": "Towing & Recovery",
     "price": 8000,
     "status": "Available",
@@ -530,341 +471,9 @@ const INVENTORY = [
       "Representative category photo; actual item may vary",
       "Delivery available",
       "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
+      "Ready to work — Email for current availability",
       "Heavy-duty towing and recovery equipment built for commercial work",
       "A practical setup for equipment yards, transport operations and recovery work"
-    ],
-    "representativeImage": true
-  },
-  {
-    "id": "sheet-14",
-    "title": "NEW Fully Loaded 6-Seater Luxury Golf Cart - Red",
-    "category": "Golf Carts",
-    "type": "6-Seater Golf Cart",
-    "price": 8500,
-    "status": "Available",
-    "image": "assets/images/inventory/golf-carts/red-6-main.jpg",
-    "images": [
-      "assets/images/inventory/golf-carts/red-6-main.jpg",
-      "assets/images/inventory/golf-carts/red-6-2.jpg",
-      "assets/images/inventory/golf-carts/red-6-3.jpg",
-      "assets/images/inventory/golf-carts/red-6-4.jpg",
-      "assets/images/inventory/golf-carts/red-6-display.jpg",
-      "assets/images/inventory/golf-carts/red-6-6.jpg",
-      "assets/images/inventory/golf-carts/red-6-7.jpg"
-    ],
-    "serial": "",
-    "details": [
-      "6-passenger seating",
-      "Brand new / unused",
-      "Fully loaded luxury electric golf cart",
-      "Off-road tires with premium alloy-style wheels",
-      "Touchscreen LCD display with Bluetooth, radio and USB controls",
-      "Built-in speaker / audio system",
-      "Luxury quilted seating",
-      "LED headlights and modern lighting package",
-      "Front brush guard and front storage basket",
-      "Extended roof for passenger coverage",
-      "Side mirrors and passenger grab handles",
-      "Rear flip seat / utility platform",
-      "Great for ranches, properties, neighborhoods, events, resorts, warehouses and recreation",
-      "Delivery available — call or text for a quote",
-      "Premium appearance with practical features for properties, neighborhoods, events and recreation",
-      "Built to combine comfort, utility and a loaded custom look"
-    ]
-  },
-  {
-    "id": "sheet-15",
-    "title": "NEW Fully Loaded 6-Seater Luxury Golf Cart - Black",
-    "category": "Golf Carts",
-    "type": "6-Seater Golf Cart",
-    "price": 8500,
-    "status": "Available",
-    "image": "assets/images/inventory/golf-carts/black-6-main.jpg",
-    "images": [
-      "assets/images/inventory/golf-carts/black-6-main.jpg",
-      "assets/images/inventory/golf-carts/black-6-2.jpg",
-      "assets/images/inventory/golf-carts/black-6-3.jpg",
-      "assets/images/inventory/golf-carts/black-6-4.jpg",
-      "assets/images/inventory/golf-carts/black-6-5.jpg"
-    ],
-    "serial": "",
-    "details": [
-      "6-passenger seating",
-      "Brand new / unused",
-      "Fully loaded luxury electric golf cart",
-      "Off-road tires with premium alloy-style wheels",
-      "Touchscreen LCD display with Bluetooth, radio and USB controls",
-      "Built-in speaker / audio system",
-      "Luxury quilted seating",
-      "LED headlights and modern lighting package",
-      "Front brush guard and front storage basket",
-      "Extended roof for passenger coverage",
-      "Side mirrors and passenger grab handles",
-      "Rear flip seat / utility platform",
-      "Great for ranches, properties, neighborhoods, events, resorts, warehouses and recreation",
-      "Delivery available — call or text for a quote",
-      "Premium appearance with practical features for properties, neighborhoods, events and recreation",
-      "Built to combine comfort, utility and a loaded custom look"
-    ]
-  },
-  {
-    "id": "sheet-16",
-    "title": "NEW Fully Loaded 4-Seater Luxury Golf Cart - White",
-    "category": "Golf Carts",
-    "type": "4-Seater Golf Cart",
-    "price": 6500,
-    "status": "Available",
-    "image": "assets/images/inventory/golf-carts/white-4-main.jpg",
-    "images": [
-      "assets/images/inventory/golf-carts/white-4-main.jpg"
-    ],
-    "serial": "",
-    "details": [
-      "4-passenger seating",
-      "Brand new / unused",
-      "Fully loaded luxury electric golf cart",
-      "Off-road tires with premium alloy-style wheels",
-      "Touchscreen LCD display with Bluetooth, radio and USB controls",
-      "Built-in speaker / audio system",
-      "Luxury quilted seating",
-      "LED headlights and modern lighting package",
-      "Front brush guard and front storage basket",
-      "Extended roof for passenger coverage",
-      "Side mirrors and passenger grab handles",
-      "Rear flip seat / utility platform",
-      "Great for ranches, properties, neighborhoods, events, resorts, warehouses and recreation",
-      "Delivery available — call or text for a quote",
-      "Premium appearance with practical features for properties, neighborhoods, events and recreation",
-      "Built to combine comfort, utility and a loaded custom look"
-    ]
-  },
-  {
-    "id": "sheet-18",
-    "title": "NEW Fully Loaded 4-Seater Luxury Golf Cart - Red",
-    "category": "Golf Carts",
-    "type": "4-Seater Golf Cart",
-    "price": 7250,
-    "status": "Available",
-    "image": "assets/images/inventory/golf-carts/red-4-main.jpg",
-    "images": [
-      "assets/images/inventory/golf-carts/red-4-main.jpg",
-      "assets/images/inventory/golf-carts/red-4-2.jpg",
-      "assets/images/inventory/golf-carts/red-4-3.jpg",
-      "assets/images/inventory/golf-carts/red-4-4.jpg",
-      "assets/images/inventory/golf-carts/red-4-5.jpg",
-      "assets/images/inventory/golf-carts/red-4-display.jpg",
-      "assets/images/inventory/golf-carts/red-4-7.jpg",
-      "assets/images/inventory/golf-carts/red-4-wheel.jpg",
-      "assets/images/inventory/golf-carts/red-4-9.jpg",
-      "assets/images/inventory/golf-carts/red-4-10.jpg"
-    ],
-    "serial": "",
-    "details": [
-      "4-passenger seating",
-      "Rear flip seat converts to a utility / cargo platform",
-      "Under-seat / rear storage compartment",
-      "Brand new / unused",
-      "Fully loaded luxury electric golf cart",
-      "Off-road tires with premium alloy-style wheels",
-      "Touchscreen LCD display with Bluetooth, radio and USB controls",
-      "Built-in speaker / audio system",
-      "Luxury quilted seating",
-      "LED headlights and modern lighting package",
-      "Front brush guard and front storage basket",
-      "Extended roof for passenger coverage",
-      "Side mirrors and passenger grab handles",
-      "Rear flip seat / utility platform",
-      "Great for ranches, properties, neighborhoods, events, resorts, warehouses and recreation",
-      "Delivery available — call or text for a quote",
-      "Premium appearance with practical features for properties, neighborhoods, events and recreation",
-      "Built to combine comfort, utility and a loaded custom look"
-    ]
-  },
-  {
-    "id": "sheet-19",
-    "title": "2026 AGT SDA140T Mini Compact Track Loader",
-    "category": "Skid Steers",
-    "type": "Skid Steers",
-    "price": 4875,
-    "status": "Available",
-    "image": "https://images.unsplash.com/photo-1763516763181-4372f2987360?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=70&w=1400",
-    "serial": "",
-    "details": [
-      "New / unused",
-      "Representative category photo; actual item may vary",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "Compact, versatile equipment built for contractors, landscaping, farms and property maintenance",
-      "A strong choice when you need productive equipment that is easier to transport and maneuver"
-    ],
-    "representativeImage": true
-  },
-  {
-    "id": "sheet-20",
-    "title": "NEW V1000 Mini Skid Steer - Kubota Diesel Engine - 12 GPM",
-    "category": "Skid Steers",
-    "type": "Mini Skid Steer",
-    "price": 18625,
-    "status": "Available",
-    "image": "assets/images/inventory/v1000/v1000-main.jpg",
-    "images": [
-      "assets/images/inventory/v1000/v1000-main.jpg",
-      "assets/images/inventory/v1000/v1000-2.jpg",
-      "assets/images/inventory/v1000/v1000-3.jpg"
-    ],
-    "serial": "",
-    "details": [
-      "Brand new / unused",
-      "Kubota D902 3-cylinder liquid-cooled diesel engine",
-      "Approximately 25 HP",
-      "12 GPM auxiliary hydraulic flow",
-      "Approximately 2,900 PSI hydraulic pressure",
-      "Rubber track undercarriage for traction and stability",
-      "Quick-connect auxiliary hydraulics",
-      "Bucket included",
-      "Compact stand-on design built for tight access areas",
-      "Works with a wide range of mini skid steer attachments",
-      "Strong diesel power for landscaping, land clearing, construction, farms and property maintenance",
-      "Delivery available — call or text for a quote",
-      "Compact, versatile equipment built for contractors, landscaping, farms and property maintenance",
-      "A strong choice when you need productive equipment that is easier to transport and maneuver"
-    ]
-  },
-  {
-    "id": "sheet-21",
-    "title": "NEW AGT MX-MRT14 Gas Mini Skid Steer / Compact Track Loader",
-    "category": "Skid Steers",
-    "type": "Mini Skid Steer",
-    "price": 4875,
-    "status": "Available",
-    "image": "assets/images/inventory/new-update/gas-mini-skid-1.jpg",
-    "serial": "",
-    "details": [
-      "Brand new gas-powered mini skid steer built for compact jobs and tight access areas",
-      "Rubber tracks provide strong traction while keeping the machine compact and easy to maneuver",
-      "Front bucket and auxiliary hydraulics make it a versatile platform for multiple attachments",
-      "Great for landscaping, grading, trenching, cleanup, material handling, farms and property maintenance",
-      "Compact size makes it easier to work through gates, yards and congested job sites",
-      "A practical workhorse for contractors who want skid steer capability without the size of a full-size machine",
-      "Delivery available — call or text for a quote"
-    ],
-    "images": [
-      "assets/images/inventory/new-update/gas-mini-skid-1.jpg",
-      "assets/images/inventory/new-update/gas-mini-skid-2.jpg",
-      "assets/images/inventory/new-update/gas-mini-skid-3.jpg"
-    ]
-  },
-  {
-    "id": "sheet-22",
-    "title": "NEW CFG H16R Mini Excavator - Green",
-    "category": "Excavators",
-    "type": "Mini Excavator",
-    "price": 4875,
-    "status": "Available",
-    "image": "assets/images/inventory/new-update/h16r-green-1.jpg",
-    "serial": "",
-    "details": [
-      "Brand new compact H16R mini excavator with rubber tracks and canopy",
-      "Strong compact machine for trenching, landscaping, drainage, small excavation and property maintenance",
-      "Hydraulic boom and bucket provide versatile digging and loading capability",
-      "Front dozer blade is useful for backfilling, grading and cleanup",
-      "Rubber tracks provide good traction and help reduce surface damage",
-      "Open operator station offers excellent visibility around the machine",
-      "Compact size makes transportation and tight-access work easier",
-      "Delivery available"
-    ],
-    "images": [
-      "assets/images/inventory/new-update/h16r-green-1.jpg",
-      "assets/images/inventory/new-update/h16r-green-2.jpg",
-      "assets/images/inventory/new-update/h16r-green-3.jpg",
-      "assets/images/inventory/new-update/h16r-green-4.jpg"
-    ]
-  },
-  {
-    "id": "sheet-23",
-    "title": "NEW CFG MX15RX Mini Excavator - Yellow",
-    "category": "Excavators",
-    "type": "Mini Excavator",
-    "price": 4875,
-    "status": "Available",
-    "image": "assets/images/inventory/new-update/mx15rx-yellow-1.jpg",
-    "serial": "",
-    "details": [
-      "Brand new compact mini excavator with rubber tracks and open canopy",
-      "Compact footprint is ideal for landscaping, trenching, drainage, small foundations and tight-access work",
-      "Hydraulic boom and bucket provide smooth digging and material handling",
-      "Front dozer blade helps with backfilling, leveling and job-site cleanup",
-      "Rubber tracks provide traction while being friendlier to finished surfaces than steel tracks",
-      "Comfortable operator station with simple controls and excellent visibility",
-      "Easy-to-transport size makes it a strong option for contractors, farms, rentals and property owners",
-      "Delivery available"
-    ],
-    "images": [
-      "assets/images/inventory/new-update/mx15rx-yellow-1.jpg",
-      "assets/images/inventory/new-update/mx15rx-yellow-2.jpg",
-      "assets/images/inventory/new-update/mx15rx-yellow-3.jpg",
-      "assets/images/inventory/new-update/mx15rx-yellow-4.jpg"
-    ]
-  },
-  {
-    "id": "sheet-24",
-    "title": "2026 ME15 Gasoline Mini Excavator",
-    "category": "Excavators",
-    "type": "Excavators",
-    "price": 4875,
-    "status": "Available",
-    "image": "https://images.unsplash.com/photo-1495036019936-220b29b930ea?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=70&w=1400",
-    "serial": "",
-    "details": [
-      "New / unused",
-      "Representative category photo; actual item may vary",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
-      "Built to help contractors and property owners get more productivity from their equipment"
-    ],
-    "representativeImage": true
-  },
-  {
-    "id": "sheet-25",
-    "title": "2026 CFG H13R Mini Excavator",
-    "category": "Excavators",
-    "type": "Excavators",
-    "price": 4875,
-    "status": "Available",
-    "image": "https://images.unsplash.com/photo-1495036019936-220b29b930ea?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=70&w=1400",
-    "serial": "",
-    "details": [
-      "New / unused",
-      "Representative category photo; actual item may vary",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
-      "Built to help contractors and property owners get more productivity from their equipment"
-    ],
-    "representativeImage": true
-  },
-  {
-    "id": "sheet-26",
-    "title": "2026 CFG MH13RX Mini Excavator",
-    "category": "Excavators",
-    "type": "Excavators",
-    "price": 4875,
-    "status": "Available",
-    "image": "https://images.unsplash.com/photo-1495036019936-220b29b930ea?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=70&w=1400",
-    "serial": "",
-    "details": [
-      "New / unused",
-      "Representative category photo; actual item may vary",
-      "Delivery available",
-      "Built for contractors, farms, ranches, landscaping and property maintenance",
-      "Ready to work — call or text for current availability",
-      "A practical attachment/equipment option for excavation, land clearing, trenching and job-site work",
-      "Built to help contractors and property owners get more productivity from their equipment"
     ],
     "representativeImage": true
   },
@@ -914,7 +523,7 @@ const INVENTORY = [
       "Useful for land clearing, fence-line work, landscaping and property cleanup",
       "Heavy steel construction with skid steer quick-attach mounting",
       "A practical attachment for contractors, farms, ranches and acreage maintenance",
-      "Call with your skid steer model to confirm fitment",
+      "Email us with your skid steer model to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -937,7 +546,7 @@ const INVENTORY = [
       "Great for soil, sand, gravel, rock, landscaping material and job-site cleanup",
       "Useful for contractors who want to process material directly at the job site and reduce hauling",
       "Skid steer quick-attach mounting with hydraulic hoses and couplers",
-      "Call with your skid steer model and hydraulic flow to confirm fitment",
+      "Email us with your skid steer model and hydraulic flow to confirm fitment",
       "Delivery available"
     ],
     "images": [
@@ -1018,10 +627,11 @@ const INVENTORY = [
       "Great for fence lines, right-of-ways, land clearing, property cleanup and hard-to-reach areas",
       "Excavator mounting gives the operator reach and control on slopes, ditches and uneven terrain",
       "Heavy-duty steel housing and hydraulic drive for demanding clearing work",
-      "Call with your excavator make, model, weight class and hydraulic flow to confirm fitment",
+      "Email us with your excavator make, model, weight class and hydraulic flow to confirm fitment",
       "Delivery available"
     ]
-  }  ,{
+  },
+  {
     "id": "agt-spa84-dozer",
     "title": "NEW AGROTK SPA84 84\" Skid Steer Dozer Blade",
     "category": "Full-Size Skid Steer Attachments",
@@ -1041,7 +651,7 @@ const INVENTORY = [
       "Recommended for approximately 30–60 HP machines",
       "Universal skid steer quick-attach mount",
       "Approx. shipping weight: 668 lb",
-      "Delivery available — call or text to confirm fitment"
+      "Delivery available — Email to confirm fitment"
     ]
   },
   {
@@ -1061,7 +671,7 @@ const INVENTORY = [
       "Great for land clearing, ranch work, storm cleanup, demolition and property maintenance",
       "Skid steer quick-attach style mounting",
       "Hydraulic hoses included as equipped",
-      "Call with your machine model and hydraulic information to confirm fitment",
+      "Email us with your machine model and hydraulic information to confirm fitment",
       "Delivery available"
     ]
   },
@@ -1084,7 +694,7 @@ const INVENTORY = [
       "Approx. height: 955 mm",
       "ISO hitch / loader-style mounting shown on manufacturer tag",
       "Great for pallets, lumber, building supplies, farm material and equipment handling",
-      "Call with your tractor or loader model to confirm fitment",
+      "Email us with your tractor or loader model to confirm fitment",
       "Delivery available"
     ]
   },
@@ -1108,9 +718,8 @@ const INVENTORY = [
       "Approx. tine width: 3.94 inches and tine thickness: 1.26 inches",
       "Approx. gross weight: 595 lb",
       "Great for pallets, lumber, material yards, farms, warehouses and construction sites",
-      "Call with your machine model to confirm hydraulic and mounting compatibility",
+      "Email us with your machine model to confirm hydraulic and mounting compatibility",
       "Delivery available"
     ]
   }
-
 ];
